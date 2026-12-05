@@ -1,0 +1,11 @@
+[project]
+name = "grok-x-thread-writer"
+version = "0.1.0"
+description = "Draft X posts and threads with Grok, checked locally against X length rules (drafts only)"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lowe Malone"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
